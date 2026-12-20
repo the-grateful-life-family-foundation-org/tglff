@@ -773,7 +773,9 @@ section {
         left: -100%;
         top: 70px;
         flex-direction: column;
-        background-color: var(--background-white);
+        background-image: linear-gradient(rgba(20,40,20,0.92), rgba(20,40,20,0.92)), url('lake-panorama.jpg');
+        background-size: cover;
+        background-position: center;
         width: 100%;
         text-align: center;
         transition: 0.3s;
